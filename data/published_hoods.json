@@ -1142,5 +1142,16 @@
     "cfm": 1240,
     "duct_in": 10,
     "date": "2026-12-07"
+  },
+  {
+    "hood_name": "36-Inch 92,000 BTU Gas Range (Custom Wood Hood Insert)",
+    "slug": "36-inch-92000-btu-gas-range-custom-wood-hood-insert-cfm-duct-calculator",
+    "title": "36-Inch 92,000 BTU Gas Range (Custom Wood Hood Insert) CFM, Duct Size & Make-Up Air Calculator (2026)",
+    "description": "Calculate exact range hood exhaust flow (1,100 CFM for 92,000 BTU), 10-inch rigid duct velocity (2,018 FPM), and IRC M1503.4 Make-Up Air damper sizing for 36-Inch 92,000 BTU Gas Range (Custom Wood Hood Insert).",
+    "hood_in": 36,
+    "btu": 92000,
+    "cfm": 1100,
+    "duct_in": 10,
+    "date": "2026-12-08"
   }
 ]
