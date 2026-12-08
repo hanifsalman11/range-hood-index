@@ -1153,5 +1153,16 @@
     "cfm": 1100,
     "duct_in": 10,
     "date": "2026-12-08"
+  },
+  {
+    "hood_name": "36-Inch 110,000 BTU Gas Range (Wall-Mount Chimney)",
+    "slug": "36-inch-110000-btu-gas-range-wall-mount-chimney-cfm-duct-calculator",
+    "title": "36-Inch 110,000 BTU Gas Range (Wall-Mount Chimney) CFM, Duct Size & Make-Up Air Calculator (2026)",
+    "description": "Calculate exact range hood exhaust flow (1,320 CFM for 110,000 BTU), 10-inch rigid duct velocity (2,422 FPM), and IRC M1503.4 Make-Up Air damper sizing for 36-Inch 110,000 BTU Gas Range (Wall-Mount Chimney).",
+    "hood_in": 36,
+    "btu": 110000,
+    "cfm": 1320,
+    "duct_in": 10,
+    "date": "2026-12-08"
   }
 ]
