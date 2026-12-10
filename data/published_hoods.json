@@ -1175,5 +1175,16 @@
     "cfm": 1320,
     "duct_in": 10,
     "date": "2026-12-09"
+  },
+  {
+    "hood_name": "36-Inch 110,000 BTU Gas Range (Kitchen Island Mount)",
+    "slug": "36-inch-110000-btu-gas-range-kitchen-island-mount-cfm-duct-calculator",
+    "title": "36-Inch 110,000 BTU Gas Range (Kitchen Island Mount) CFM, Duct Size & Make-Up Air Calculator (2026)",
+    "description": "Calculate exact range hood exhaust flow (1,480 CFM for 110,000 BTU), 10-inch rigid duct velocity (2,716 FPM), and IRC M1503.4 Make-Up Air damper sizing for 36-Inch 110,000 BTU Gas Range (Kitchen Island Mount).",
+    "hood_in": 42,
+    "btu": 110000,
+    "cfm": 1480,
+    "duct_in": 10,
+    "date": "2026-12-10"
   }
 ]
