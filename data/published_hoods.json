@@ -1208,5 +1208,16 @@
     "cfm": 540,
     "duct_in": 8,
     "date": "2026-12-11"
+  },
+  {
+    "hood_name": "42-Inch 45,000 BTU Gas Range (Under-Cabinet Pro)",
+    "slug": "42-inch-45000-btu-gas-range-under-cabinet-pro-cfm-duct-calculator",
+    "title": "42-Inch 45,000 BTU Gas Range (Under-Cabinet Pro) CFM, Duct Size & Make-Up Air Calculator (2026)",
+    "description": "Calculate exact range hood exhaust flow (540 CFM for 45,000 BTU), 8-inch rigid duct velocity (1,547 FPM), and IRC M1503.4 Make-Up Air damper sizing for 42-Inch 45,000 BTU Gas Range (Under-Cabinet Pro).",
+    "hood_in": 42,
+    "btu": 45000,
+    "cfm": 540,
+    "duct_in": 8,
+    "date": "2026-12-12"
   }
 ]
