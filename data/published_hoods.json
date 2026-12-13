@@ -1219,5 +1219,16 @@
     "cfm": 540,
     "duct_in": 8,
     "date": "2026-12-12"
+  },
+  {
+    "hood_name": "42-Inch 45,000 BTU Gas Range (Kitchen Island Mount)",
+    "slug": "42-inch-45000-btu-gas-range-kitchen-island-mount-cfm-duct-calculator",
+    "title": "42-Inch 45,000 BTU Gas Range (Kitchen Island Mount) CFM, Duct Size & Make-Up Air Calculator (2026)",
+    "description": "Calculate exact range hood exhaust flow (630 CFM for 45,000 BTU), 8-inch rigid duct velocity (1,805 FPM), and IRC M1503.4 Make-Up Air damper sizing for 42-Inch 45,000 BTU Gas Range (Kitchen Island Mount).",
+    "hood_in": 48,
+    "btu": 45000,
+    "cfm": 630,
+    "duct_in": 8,
+    "date": "2026-12-13"
   }
 ]
