@@ -1329,5 +1329,16 @@
     "cfm": 780,
     "duct_in": 8,
     "date": "2026-12-18"
+  },
+  {
+    "hood_name": "42-Inch 78,000 BTU Gas Range (Wall-Mount Chimney)",
+    "slug": "42-inch-78000-btu-gas-range-wall-mount-chimney-cfm-duct-calculator",
+    "title": "42-Inch 78,000 BTU Gas Range (Wall-Mount Chimney) CFM, Duct Size & Make-Up Air Calculator (2026)",
+    "description": "Calculate exact range hood exhaust flow (940 CFM for 78,000 BTU), 10-inch rigid duct velocity (1,725 FPM), and IRC M1503.4 Make-Up Air damper sizing for 42-Inch 78,000 BTU Gas Range (Wall-Mount Chimney).",
+    "hood_in": 42,
+    "btu": 78000,
+    "cfm": 940,
+    "duct_in": 10,
+    "date": "2026-12-18"
   }
 ]
