@@ -1417,5 +1417,38 @@
     "cfm": 1100,
     "duct_in": 10,
     "date": "2026-12-20"
+  },
+  {
+    "hood_name": "What  Duct  1200  Range Hood",
+    "slug": "what-duct-1200-range-hood-cfm-duct-calculator",
+    "title": "What  Duct  1200  Range Hood CFM, Duct Size & Make-Up Air Calculator (2026)",
+    "description": "Calculate exact range hood exhaust flow (780 CFM for 65,000 BTU), 8-inch rigid duct velocity (2,235 FPM), and IRC M1503.4 Make-Up Air damper sizing for What  Duct  1200  Range Hood.",
+    "hood_in": 36,
+    "btu": 65000,
+    "cfm": 780,
+    "duct_in": 8,
+    "date": "2026-12-20"
+  },
+  {
+    "hood_name": "Make Up Air Damper 6",
+    "slug": "make-up-air-damper-6-cfm-duct-calculator",
+    "title": "Make Up Air Damper 6 CFM, Duct Size & Make-Up Air Calculator (2026)",
+    "description": "Calculate exact range hood exhaust flow (780 CFM for 65,000 BTU), 8-inch rigid duct velocity (2,235 FPM), and IRC M1503.4 Make-Up Air damper sizing for Make Up Air Damper 6.",
+    "hood_in": 36,
+    "btu": 65000,
+    "cfm": 780,
+    "duct_in": 8,
+    "date": "2026-12-20"
+  },
+  {
+    "hood_name": "Make Up Air Damper Switch",
+    "slug": "make-up-air-damper-switch-cfm-duct-calculator",
+    "title": "Make Up Air Damper Switch CFM, Duct Size & Make-Up Air Calculator (2026)",
+    "description": "Calculate exact range hood exhaust flow (780 CFM for 65,000 BTU), 8-inch rigid duct velocity (2,235 FPM), and IRC M1503.4 Make-Up Air damper sizing for Make Up Air Damper Switch.",
+    "hood_in": 36,
+    "btu": 65000,
+    "cfm": 780,
+    "duct_in": 8,
+    "date": "2026-12-20"
   }
 ]
