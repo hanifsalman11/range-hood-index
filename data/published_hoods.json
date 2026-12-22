@@ -1494,5 +1494,27 @@
     "cfm": 1320,
     "duct_in": 10,
     "date": "2026-12-22"
+  },
+  {
+    "hood_name": "Hauslane Range Hood Clock Set",
+    "slug": "hauslane-range-hood-clock-set-cfm-duct-calculator",
+    "title": "Hauslane Range Hood Clock Set CFM, Duct Size & Make-Up Air Calculator (2026)",
+    "description": "Calculate exact range hood exhaust flow (780 CFM for 65,000 BTU), 8-inch rigid duct velocity (2,235 FPM), and IRC M1503.4 Make-Up Air damper sizing for Hauslane Range Hood Clock Set.",
+    "hood_in": 36,
+    "btu": 65000,
+    "cfm": 780,
+    "duct_in": 8,
+    "date": "2026-12-22"
+  },
+  {
+    "hood_name": "48-Inch 78,000 BTU Gas Range (Wall-Mount Chimney)",
+    "slug": "48-inch-78000-btu-gas-range-wall-mount-chimney-cfm-duct-calculator",
+    "title": "48-Inch 78,000 BTU Gas Range (Wall-Mount Chimney) CFM, Duct Size & Make-Up Air Calculator (2026)",
+    "description": "Calculate exact range hood exhaust flow (940 CFM for 78,000 BTU), 10-inch rigid duct velocity (1,725 FPM), and IRC M1503.4 Make-Up Air damper sizing for 48-Inch 78,000 BTU Gas Range (Wall-Mount Chimney).",
+    "hood_in": 48,
+    "btu": 78000,
+    "cfm": 940,
+    "duct_in": 10,
+    "date": "2026-12-22"
   }
 ]
